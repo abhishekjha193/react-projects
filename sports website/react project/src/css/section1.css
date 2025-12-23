@@ -1,0 +1,44 @@
+.out {
+  height: 88vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.in {
+ width: 98%;
+ height: 95%;
+ border-radius: 1rem;
+ overflow: hidden;
+}
+
+.in div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 20%;
+    left: 19%; 
+    gap: 10px;
+    color: white;
+}
+.in div h1{ 
+    font-size: 3rem;
+    font-weight: 100;
+}
+.in div h2{ 
+    font-size: 1rem;
+    padding: 1rem;
+    background-color: black;
+    border-radius: 2rem;
+    font-weight: 100;
+    margin-top: 20px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 30%; 
+}
+

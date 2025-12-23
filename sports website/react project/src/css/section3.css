@@ -1,0 +1,101 @@
+.services {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 4rem;
+  font-family: sans-serif;
+}
+
+/* LEFT */
+.services-left {
+  width: 35%;
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  border: 1px solid #000;
+  border-radius: 2rem;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.desc {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 1.5rem 0;
+}
+
+.btn {
+  padding: 0.8rem 1.8rem;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.services-right {
+  display: flex;
+  gap: 2rem;
+  width: 60%;
+}
+
+.card {
+  position: relative;
+  border-radius: 2rem;
+  overflow: hidden;
+  color: #fff;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* card sizes */
+.card.big {
+  width: 60%;
+  height: 260px;
+}
+
+.card.small {
+  width: 40%;
+  height: 260px;
+}
+
+/* overlay content */
+.card p {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  z-index: 2;
+  font-size: 1rem;
+}
+
+.tag {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-size: 0.75rem;
+  z-index: 2;
+}
+
+/* dark overlay for readability */
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.5),
+    transparent
+  );
+}
